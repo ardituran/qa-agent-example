@@ -6,6 +6,19 @@ The guide contains no credentials, internal links, customer data, or office data
 
 Read this guide in Indonesian: [how-multica-works-id.md](how-multica-works-id.md).
 
+## Contents
+
+1. [The short answer](#1-the-short-answer)
+2. [Feynman step 1: explain it to a beginner](#2-feynman-step-1-explain-it-to-a-beginner)
+3. [Midas: the gateway to AI models](#3-midas-the-gateway-to-ai-models)
+4. [Labs Playdev: the building where machines live](#4-labs-playdev-the-building-where-machines-live)
+5. [Labs Multica: the desk and the task board](#5-labs-multica-the-desk-and-the-task-board)
+6. [How the three layers work together](#6-how-the-three-layers-work-together)
+7. [Common wrong ideas](#7-common-wrong-ideas)
+8. [Troubleshooting in three minutes](#8-troubleshooting-in-three-minutes)
+9. [Safety rules](#9-safety-rules)
+10. [Feynman self-test: explain it back](#10-feynman-self-test-explain-it-back)
+
 ## 1. The short answer
 
 Think about an office. The office has three parts.
@@ -19,6 +32,22 @@ Think about an office. The office has three parts.
 The three layers form one chain:
 
 > Labs Multica is the place where you work. Labs Playdev is the place where the machine lives. Midas makes the machine think.
+
+The path for one task looks like this:
+
+```mermaid
+sequenceDiagram
+    actor You
+    participant M as Labs Multica
+    participant P as Labs Playdev
+    participant D as Midas
+    You->>M: Write a task
+    M->>P: Send the task to the runtime
+    P->>D: Ask for a model answer
+    D-->>P: Return the model answer
+    P-->>M: Post the result
+    M-->>You: Show the result for review
+```
 
 Each layer has a separate job. You cannot replace one layer with another.
 
