@@ -8,15 +8,7 @@ All examples in this repository are fictional. The repository contains no custom
 
 This is the default version in simple English. Read the Indonesian version in [readme-id.md](readme-id.md).
 
-## What is in this repository
-
-| Path | Content | Indonesian version |
-| --- | --- | --- |
-| [docs/how-multica-works.md](docs/how-multica-works.md) | Detailed guide about Midas, Labs Playdev, and Labs Multica | [how-multica-works-id.md](docs/how-multica-works-id.md) |
-| [skills/requirement-to-test-cases/SKILL.md](skills/requirement-to-test-cases/SKILL.md) | Sample QA agent skill. It turns a requirement into test cases for review | [skill-id.md](skills/requirement-to-test-cases/skill-id.md) |
-| [prompts/requirement-to-test-cases.md](prompts/requirement-to-test-cases.md) | Sample task prompt for an agent | [requirement-to-test-cases-id.md](prompts/requirement-to-test-cases-id.md) |
-| [examples/order-cancellation/requirement.md](examples/order-cancellation/requirement.md) | Fictional requirement with acceptance criteria | [requirement-id.md](examples/order-cancellation/requirement-id.md) |
-| [examples/order-cancellation/test-cases.md](examples/order-cancellation/test-cases.md) | Sample output with test cases and open questions | [test-cases-id.md](examples/order-cancellation/test-cases-id.md) |
+Repo overview, FAQ, and docs index: [docs/repo-card.md](docs/repo-card.md).
 
 ## Where to start
 
