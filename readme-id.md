@@ -6,15 +6,7 @@ Semua contoh di sini fiktif. Tidak ada data pelanggan, data kantor, atau kredens
 
 Versi default ada dalam bahasa Inggris sederhana: [README.md](README.md).
 
-## Isi repo
-
-| Lokasi | Isi | Versi bahasa Inggris |
-| --- | --- | --- |
-| [docs/how-multica-works-id.md](docs/how-multica-works-id.md) | Panduan lengkap Midas, Labs Playdev, dan Labs Multica | [how-multica-works.md](docs/how-multica-works.md) |
-| [skills/requirement-to-test-cases/skill-id.md](skills/requirement-to-test-cases/skill-id.md) | Contoh skill agent QA. Isinya cara mengubah requirement jadi test case yang siap ditinjau | [SKILL.md](skills/requirement-to-test-cases/SKILL.md) |
-| [prompts/requirement-to-test-cases-id.md](prompts/requirement-to-test-cases-id.md) | Contoh prompt tugas untuk agent | [requirement-to-test-cases.md](prompts/requirement-to-test-cases.md) |
-| [examples/order-cancellation/requirement-id.md](examples/order-cancellation/requirement-id.md) | Requirement fiktif dengan acceptance criteria | [requirement.md](examples/order-cancellation/requirement.md) |
-| [examples/order-cancellation/test-cases-id.md](examples/order-cancellation/test-cases-id.md) | Contoh hasil berisi test case dan pertanyaan terbuka | [test-cases.md](examples/order-cancellation/test-cases.md) |
+Kartu repo, FAQ, dan daftar docs: [docs/repo-card-id.md](docs/repo-card-id.md).
 
 ## Mulai dari mana
 
