@@ -6,6 +6,19 @@ Di panduan ini tidak ada kredensial, tautan internal, data pelanggan, atau data 
 
 Versi bahasa Inggris sederhana: [how-multica-works.md](how-multica-works.md).
 
+## Isi
+
+1. [Intinya dalam satu menit](#1-intinya-dalam-satu-menit)
+2. [Langkah pertama Feynman: jelaskan ke pemula](#2-langkah-pertama-feynman-jelaskan-ke-pemula)
+3. [Midas: pintu masuk ke banyak model AI](#3-midas-pintu-masuk-ke-banyak-model-ai)
+4. [Labs Playdev: gedung tempat mesin hidup](#4-labs-playdev-gedung-tempat-mesin-hidup)
+5. [Labs Multica: meja kerja dan papan tugas](#5-labs-multica-meja-kerja-dan-papan-tugas)
+6. [Ketiganya bekerja sama bagaimana](#6-ketiganya-bekerja-sama-bagaimana)
+7. [Salah paham yang sering muncul](#7-salah-paham-yang-sering-muncul)
+8. [Cari masalah dalam tiga menit](#8-cari-masalah-dalam-tiga-menit)
+9. [Aturan keamanan](#9-aturan-keamanan)
+10. [Uji pemahaman gaya Feynman](#10-uji-pemahaman-gaya-feynman)
+
 ## 1. Intinya dalam satu menit
 
 Bayangkan sebuah kantor. Ada tiga bagian.
@@ -19,6 +32,22 @@ Bayangkan sebuah kantor. Ada tiga bagian.
 Ketiganya satu rantai:
 
 > Labs Multica tempat kamu bekerja. Labs Playdev tempat mesinnya hidup. Midas yang membuat mesinnya bisa berpikir.
+
+Alur satu tugas seperti ini:
+
+```mermaid
+sequenceDiagram
+    actor Kamu
+    participant M as Labs Multica
+    participant P as Labs Playdev
+    participant D as Midas
+    Kamu->>M: Tulis tugas
+    M->>P: Kirim tugas ke runtime
+    P->>D: Minta jawaban model
+    D-->>P: Kembalikan jawaban model
+    P-->>M: Tulis hasil
+    M-->>Kamu: Tampilkan hasil untuk ditinjau
+```
 
 Tiap lapisan punya tugas sendiri. Satu lapisan tidak bisa diganti lapisan lain.
 
