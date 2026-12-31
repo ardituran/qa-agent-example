@@ -1,6 +1,6 @@
 # QA agent example
 
-Read this README in Indonesian: [readme-id.md](readme-id.md).
+Read this README in Indonesian: [README-id.md](README-id.md).
 
 This repository is a public example for QA engineers. It shows how an AI agent turns a requirement into test cases. It also explains how Midas, Labs Playdev, and Labs Multica work together.
 
@@ -29,7 +29,7 @@ The skill holds the full guide for how the agent works. The prompt is the task c
 
 #### Which files have an Indonesian version?
 
-Every guide, skill, prompt, and example has an Indonesian twin. The Docs table below lists both versions. The Indonesian README is [readme-id.md](readme-id.md).
+Every guide, skill, prompt, and example has an Indonesian twin. The Docs table below lists both versions. The Indonesian README is [README-id.md](README-id.md).
 
 #### Can I copy and change the skill?
 
